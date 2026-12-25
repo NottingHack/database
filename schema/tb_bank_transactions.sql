@@ -10,7 +10,7 @@ CREATE TABLE `bank_transactions` (
   `amount` int(11) NOT NULL,
   `transaction_id` int(10) unsigned DEFAULT NULL,
   PRIMARY KEY (`id`),
-  UNIQUE KEY `duplicate_idx` (`transaction_date`,`description`,`amount`),
+  UNIQUE KEY `duplicate_idx` (`bank_id`,`transaction_date`,`description`,`amount`),
   KEY `IDX_2A30FD5711C8FB41` (`bank_id`),
   KEY `IDX_2A30FD579B6B5FBA` (`account_id`),
   KEY `IDX_2A30FD572FC0CB0F` (`transaction_id`),

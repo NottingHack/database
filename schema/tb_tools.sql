@@ -12,6 +12,8 @@ CREATE TABLE `tools` (
   `booking_length` int(11) NOT NULL,
   `length_max` int(11) NOT NULL,
   `bookings_max` int(11) NOT NULL,
+  `hidden` tinyint(1) NOT NULL DEFAULT 0,
+  `transaction_type_override` varchar(255) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
   PRIMARY KEY (`id`),
   UNIQUE KEY `UNIQ_EAFADE775E237E06` (`name`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

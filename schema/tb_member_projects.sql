@@ -9,6 +9,8 @@ CREATE TABLE `member_projects` (
   `start_date` date NOT NULL,
   `complete_date` date DEFAULT NULL,
   `state` int(11) NOT NULL,
+  `tort_reason` longtext COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `tort_date` date DEFAULT NULL,
   PRIMARY KEY (`id`),
   KEY `IDX_AB4E104EA76ED395` (`user_id`),
   CONSTRAINT `FK_AB4E104EA76ED395` FOREIGN KEY (`user_id`) REFERENCES `user` (`id`)

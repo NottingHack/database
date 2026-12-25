@@ -10,8 +10,12 @@ CREATE TABLE `roles` (
   `created_at` datetime NOT NULL,
   `updated_at` datetime NOT NULL,
   `email` varchar(255) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `email_password` varchar(255) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
   `slack_channel` varchar(255) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
   `retained` tinyint(1) NOT NULL DEFAULT 0,
+  `discord_channel` varchar(255) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `discord_private_channel` varchar(255) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `email_sync_forwarding` tinyint(1) NOT NULL DEFAULT 0,
   PRIMARY KEY (`id`),
   UNIQUE KEY `UNIQ_B63E2EC75E237E06` (`name`),
   KEY `name_index` (`name`)

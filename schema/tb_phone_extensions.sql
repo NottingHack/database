@@ -8,7 +8,7 @@ CREATE TABLE `phone_extensions` (
   `description` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
   `type` varchar(16) COLLATE utf8mb4_unicode_ci NOT NULL,
   `category` varchar(16) COLLATE utf8mb4_unicode_ci NOT NULL,
-  `sip_password` varchar(32) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `sip_password` varchar(255) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
   `mapped_number` varchar(12) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
   `hidden` tinyint(1) NOT NULL DEFAULT 0,
   PRIMARY KEY (`extension`),
